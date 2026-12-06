@@ -14,13 +14,13 @@
 | ชื่อ - นามสกุล | รหัสนักศึกษา | หน้าที่ | Branch |
 |---|---|---|---|
 | นายธนพัฒน์ พิมจำปา | 673380404-0 | หัวหน้าทีม, Fizz | Thanaphat_4040 |
-| นางสาวภัทราพร ศรีชนะ | 673380419-7 | Buzz | Phattharaphon_4197 |
+| นางสาวภัทราพร ศรีชนะ | 673380419-7 | Buzz | Phattaraporn_4197 |
 | นายกิตติพัฒน์ สีราช | 673380393-9 | FizzBuzz และโปรแกรมหลัก | Kittiphat_3939 |
 
 ## โครงสร้าง Repository
 ```
 ├── README.md
-├── AboutMyTeam/   ข้อมูลสมาชิกและขั้นตอนการทำงานร่วมกันของทีม (TeamWorkflow.md)
+├── AboutMyTeam/   ข้อมูลสมาชิกและขั้นตอนการทำงานร่วมกันของทีม (TeamWorkflow.md)V
 └── Project/       Source code และ Unit test (JUnit)
 ```
 
