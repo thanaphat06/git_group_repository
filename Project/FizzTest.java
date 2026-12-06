@@ -16,3 +16,4 @@ class FizzTest {
         assertFalse(Fizz.isFizz(4));
         assertFalse(Fizz.isFizz(5));
     }
+}
