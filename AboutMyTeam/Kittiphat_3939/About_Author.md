@@ -1,0 +1,7 @@
+Author: นายกิตติพัฒน์ สีราช
+
+My personal quote: รวยไม่ไหวแล้ว
+
+Don't wait for something outside of yourself to make your dream comes true.
+
+Semester 2/2569
